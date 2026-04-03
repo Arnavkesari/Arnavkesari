@@ -6,10 +6,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=2800&color=00F7FF&center=true&vCenter=true&width=650&lines=Engineering+AI+Systems;1000%2B+DSA+Problems+Solved;Full+Stack+%7C+RAG+%7C+Backend;Always+Learning+🚀" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Arnavkesari&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
 ---
 
 ## 🧠 About Me
